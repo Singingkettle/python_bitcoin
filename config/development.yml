@@ -1,0 +1,34 @@
+# Configuration for development environment
+network:
+  name: "devnet"
+  magic_bytes: "fabfb5da"
+  default_port: 18333
+  seed_nodes:
+    - "127.0.0.1:18333"
+  max_connections: 3
+
+blockchain:
+  genesis_hash: "000000000933ea01ad0ee984209779baaec3ced90fa3f408719526f8d77f4943"
+  target_block_time: 60  # 1 minute for faster development
+  difficulty_adjustment_interval: 144  # blocks
+  max_block_size: 1048576
+  coinbase_maturity: 10  # shorter maturity for testing
+
+mining:
+  enabled: true
+  threads: 2
+  target_difficulty: 0x1e0fffff  # easier difficulty for development
+
+database:
+  url: "sqlite:///data/devnet.db"
+  echo: true  # SQL logging for development
+  
+logging:
+  level: "DEBUG"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/devnet.log"
+
+wallet:
+  default_fee: 1000
+  auto_backup: true
+  backup_path: "backups/"

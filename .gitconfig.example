@@ -1,0 +1,26 @@
+[core]
+    autocrlf = input
+    safecrlf = true
+    filemode = false
+
+[push]
+    default = simple
+
+[pull]
+    rebase = false
+
+[init]
+    defaultBranch = main
+
+[user]
+    # 您需要设置您的Git用户信息
+    # name = Your Name
+    # email = your.email@example.com
+
+[alias]
+    st = status
+    co = checkout
+    br = branch
+    ci = commit
+    df = diff
+    lg = log --oneline --graph --decorate --all
